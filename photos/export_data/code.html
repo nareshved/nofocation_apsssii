@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#3c2f00",
+              "surface-variant": "#353534",
+              "surface-container-highest": "#353534",
+              "tertiary": "#ebc23e",
+              "surface-container": "#201f1f",
+              "surface-dim": "#131313",
+              "surface-container-low": "#1c1b1b",
+              "secondary": "#45d8ed",
+              "background": "#131313",
+              "on-primary-fixed-variant": "#004495",
+              "error-container": "#93000a",
+              "primary": "#adc6ff",
+              "inverse-surface": "#e5e2e1",
+              "outline": "#8c909f",
+              "surface-container-high": "#2a2a2a",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-container": "#00bacd",
+              "on-secondary-container": "#00444d",
+              "tertiary-fixed": "#ffe087",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary-container": "#4d8eff",
+              "on-secondary-fixed-variant": "#004f58",
+              "on-surface-variant": "#c2c6d6",
+              "on-secondary": "#00363d",
+              "on-error": "#690005",
+              "tertiary-fixed-dim": "#ebc23e",
+              "primary-fixed-dim": "#adc6ff",
+              "primary-fixed": "#d8e2ff",
+              "outline-variant": "#424754",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#3a3939",
+              "surface": "#131313",
+              "on-error-container": "#ffdad6",
+              "on-background": "#e5e2e1",
+              "on-tertiary-container": "#4e3d00",
+              "on-surface": "#e5e2e1",
+              "inverse-primary": "#005ac2",
+              "secondary-fixed-dim": "#45d8ed",
+              "error": "#ffb4ab",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-container": "#cda721",
+              "on-primary-fixed": "#001a42",
+              "on-primary-container": "#00285d",
+              "secondary-fixed": "#98f0ff",
+              "on-primary": "#002e6a",
+              "on-secondary-fixed": "#001f24",
+              "surface-tint": "#adc6ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-blur {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .pulse-glow {
+        box-shadow: 0 0 12px rgba(69, 216, 237, 0.3);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#0A0A0A] text-on-surface font-body selection:bg-primary-container/30">
+<!-- Top AppBar (From Shared Components Logic) -->
+<header class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl flex items-center justify-between px-6 py-4 shadow-[0_8px_32px_0_rgba(68,138,255,0.06)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-500" data-icon="shield">shield</span>
+<h1 class="font-manrope tracking-tight text-zinc-100 text-2xl font-bold tracking-tighter text-blue-500">Vault</h1>
+</div>
+<div class="flex-1 text-center">
+<span class="font-headline text-on-surface font-semibold text-lg">Export Data</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a professional man with clean lighting and neutral background for profile use" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuqNaCPKRf7lRmcAGvejSaM6GxZwwwuC3FASilfEAp4DxzAw6at9LHzCRHBP8aGfWHJWgVVwhmRBR6il3n1JxHR_nCa9SzdYJSW-4qyAviQ-UllgrRtDyatXx4BTCJ6-3DnM7FNJgo1HYr6JHq-7zmCANFMMOdp5htBllxp0281gIwsxkpWwFEbvkWBCbxgPwRLhs7JDdpC-h-lZ7eerTCuH7t2lTKcJjfnn9xXEWxPSF_9bWqIR2TCiI7KKhoti9711DChp4dNvC-"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-[390px] mx-auto min-h-screen">
+<!-- Hero Section -->
+<section class="flex flex-col items-center text-center mb-8">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center mb-4 ring-1 ring-outline-variant/10">
+<div class="w-14 h-14 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="download">download</span>
+</div>
+</div>
+<h2 class="font-headline text-2xl font-bold tracking-tight text-on-surface mb-2">Export Your Notifications</h2>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-[280px]">Securely download your archived history for offline auditing and backup.</p>
+</section>
+<!-- Format Selection -->
+<section class="mb-8">
+<h3 class="font-label text-xs font-semibold uppercase tracking-widest text-secondary mb-4">Select Format</h3>
+<div class="grid grid-cols-2 gap-4">
+<!-- PDF Option -->
+<div class="relative p-5 rounded-xl bg-surface-container-high ring-1 ring-primary transition-all duration-200">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="picture_as_pdf">picture_as_pdf</span>
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<p class="font-headline font-bold text-on-surface">PDF Document</p>
+<p class="text-[11px] text-on-surface-variant mt-1">Best for reading &amp; printing</p>
+</div>
+<!-- CSV Option -->
+<div class="relative p-5 rounded-xl bg-surface-container-low ring-1 ring-outline-variant/20 hover:bg-surface-container-high transition-all duration-200">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="csv">csv</span>
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center"></div>
+</div>
+<p class="font-headline font-bold text-on-surface">CSV Spreadsheet</p>
+<p class="text-[11px] text-on-surface-variant mt-1">Best for data analysis</p>
+</div>
+</div>
+</section>
+<!-- Date Range Selection -->
+<section class="mb-8">
+<h3 class="font-label text-xs font-semibold uppercase tracking-widest text-secondary mb-4">Time Period</h3>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="bg-surface-container-lowest rounded-xl p-3 ring-1 ring-outline-variant/10">
+<label class="block text-[10px] text-primary uppercase font-bold mb-1">From</label>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-on-surface-variant" data-icon="calendar_today">calendar_today</span>
+<span class="text-sm font-medium">Oct 12, 2023</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-3 ring-1 ring-outline-variant/10">
+<label class="block text-[10px] text-primary uppercase font-bold mb-1">To</label>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-on-surface-variant" data-icon="event">event</span>
+<span class="text-sm font-medium">Nov 12, 2023</span>
+</div>
+</div>
+</div>
+<!-- Quick Chips -->
+<div class="flex gap-2 overflow-x-auto custom-scrollbar">
+<span class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container text-xs font-semibold whitespace-nowrap">Last 30 Days</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-semibold whitespace-nowrap ring-1 ring-outline-variant/10">Last 3 Months</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-semibold whitespace-nowrap ring-1 ring-outline-variant/10">Year to Date</span>
+</div>
+</section>
+<!-- Filters -->
+<section class="mb-8">
+<h3 class="font-label text-xs font-semibold uppercase tracking-widest text-secondary mb-4">Source Filter</h3>
+<div class="flex gap-3 overflow-x-auto custom-scrollbar pb-2">
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center ring-2 ring-primary">
+<span class="material-symbols-outlined text-primary" data-icon="all_inclusive">all_inclusive</span>
+</div>
+<span class="text-[10px] font-bold text-primary">All Apps</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-low flex items-center justify-center ring-1 ring-outline-variant/10">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="mail">mail</span>
+</div>
+<span class="text-[10px] font-medium text-on-surface-variant">Email</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-low flex items-center justify-center ring-1 ring-outline-variant/10">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<span class="text-[10px] font-medium text-on-surface-variant">Messages</span>
+</div>
+<div class="flex flex-col items-center gap-2 min-w-[72px]">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-low flex items-center justify-center ring-1 ring-outline-variant/10">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="account_balance">account_balance</span>
+</div>
+<span class="text-[10px] font-medium text-on-surface-variant">Banking</span>
+</div>
+</div>
+</section>
+<!-- Summary Preview -->
+<section class="bg-surface-container-high/40 rounded-2xl p-5 mb-8 ring-1 ring-outline-variant/10">
+<h3 class="font-headline text-sm font-bold text-on-surface mb-4">Export Summary</h3>
+<ul class="space-y-4">
+<li class="flex justify-between items-center text-xs">
+<span class="text-on-surface-variant">Format Type</span>
+<span class="font-mono text-primary font-bold">PDF / High Fidelity</span>
+</li>
+<li class="flex justify-between items-center text-xs">
+<span class="text-on-surface-variant">Total Volume</span>
+<span class="text-on-surface font-semibold">1,248 Notifications</span>
+</li>
+<li class="flex justify-between items-center text-xs">
+<span class="text-on-surface-variant">App Filters</span>
+<span class="text-on-surface font-semibold">All Active (12 Apps)</span>
+</li>
+<li class="flex justify-between items-center text-xs border-t border-outline-variant/10 pt-4">
+<span class="text-on-surface-variant">Estimated Size</span>
+<span class="text-tertiary font-bold">4.2 MB</span>
+</li>
+</ul>
+</section>
+</main>
+<!-- Bottom Action & Navigation Shell -->
+<div class="fixed bottom-0 left-0 w-full z-50">
+<!-- Floating Action Area -->
+<div class="px-6 pb-28">
+<button class="w-full h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-headline font-extrabold flex items-center justify-center gap-3 shadow-[0_12px_40px_rgba(77,142,255,0.3)] hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined font-bold" data-icon="file_download">file_download</span>
+                EXPORT PDF
+            </button>
+</div>
+<!-- Navigation Shell (BottomNavBar Logic) -->
+<nav class="bg-zinc-950/80 backdrop-blur-2xl flex justify-around items-center px-4 pb-6 pt-3 shadow-[0_-4px_24px_rgba(0,0,0,0.8)] rounded-t-2xl">
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all">
+<span class="material-symbols-outlined" data-icon="home_storage">home_storage</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Search</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Analytics</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-blue-600/10 text-blue-400 rounded-xl px-5 py-2 ring-1 ring-blue-500/20">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Settings</span>
+</div>
+</nav>
+</div>
+</body></html>

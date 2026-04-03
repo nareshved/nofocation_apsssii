@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vault Analytics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#3c2f00",
+                        "surface-variant": "#353534",
+                        "surface-container-highest": "#353534",
+                        "tertiary": "#ebc23e",
+                        "surface-container": "#201f1f",
+                        "surface-dim": "#131313",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary": "#45d8ed",
+                        "background": "#131313",
+                        "on-primary-fixed-variant": "#004495",
+                        "error-container": "#93000a",
+                        "primary": "#adc6ff",
+                        "inverse-surface": "#e5e2e1",
+                        "outline": "#8c909f",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#00bacd",
+                        "on-secondary-container": "#00444d",
+                        "tertiary-fixed": "#ffe087",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "primary-container": "#4d8eff",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "on-surface-variant": "#c2c6d6",
+                        "on-secondary": "#00363d",
+                        "on-error": "#690005",
+                        "tertiary-fixed-dim": "#ebc23e",
+                        "primary-fixed-dim": "#adc6ff",
+                        "primary-fixed": "#d8e2ff",
+                        "outline-variant": "#424754",
+                        "inverse-on-surface": "#313030",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary-container": "#4e3d00",
+                        "on-surface": "#e5e2e1",
+                        "inverse-primary": "#005ac2",
+                        "secondary-fixed-dim": "#45d8ed",
+                        "error": "#ffb4ab",
+                        "on-tertiary-fixed": "#241a00",
+                        "tertiary-container": "#cda721",
+                        "on-primary-fixed": "#001a42",
+                        "on-primary-container": "#00285d",
+                        "secondary-fixed": "#98f0ff",
+                        "on-primary": "#002e6a",
+                        "on-secondary-fixed": "#001f24",
+                        "surface-tint": "#adc6ff"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; }
+        .glass-header { backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-on-surface select-none">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(68,138,255,0.06)] flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-500" data-icon="shield">shield</span>
+<h1 class="font-manrope tracking-tight text-zinc-100 text-2xl font-bold tracking-tighter text-blue-500">Vault</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:bg-zinc-800/50 p-2 rounded-full transition-colors cursor-pointer" data-icon="calendar_month">calendar_month</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant/30 flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional user, soft studio lighting, tech-focused profile aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYmeXkd7ERJDB82aDtsfri1zuxAl8I3s3L0tGvdGqLiUiIY5mAkdQjS0QLGSiFfH-E6cAS47Qq7yv-ylNQQOViNOdyY2MrQYvz1Slh-3EUNXOlmhmndckmPt_jODrYjcrYjyDQvdAk5wKZ47KrZKFtvkHetpLr-mr1G-_K1z5b66l1ixzQxnbVYnLDX8Co53ur-l-kqLynr1hT-MDjpr8tMl2igcbe5cAgWQBUmH7sFk-TDpKN7ntfv2KxPbUtxtoVls3UC0Axa75t"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-5 space-y-8">
+<!-- Screen Title Section -->
+<div class="flex justify-between items-end">
+<div>
+<p class="text-secondary font-label text-[10px] tracking-[0.2em] uppercase mb-1">Archivist Intelligence</p>
+<h2 class="font-headline text-3xl font-extrabold tracking-tight">Analytics</h2>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-lowest px-3 py-1.5 rounded-full ring-1 ring-outline-variant/20">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse shadow-[0_0_8px_rgba(69,216,237,0.6)]"></div>
+<span class="text-[11px] font-bold text-on-surface-variant">LIVE</span>
+</div>
+</div>
+<!-- Segmented Button (Time Period) -->
+<div class="flex p-1 bg-surface-container-lowest rounded-xl ring-1 ring-outline-variant/10">
+<button class="flex-1 py-2 text-xs font-bold bg-primary-container text-on-primary-container rounded-lg shadow-lg">Today</button>
+<button class="flex-1 py-2 text-xs font-bold text-on-surface-variant hover:text-on-surface transition-colors">Week</button>
+<button class="flex-1 py-2 text-xs font-bold text-on-surface-variant hover:text-on-surface transition-colors">Month</button>
+<button class="flex-1 py-2 text-xs font-bold text-on-surface-variant hover:text-on-surface transition-colors">All</button>
+</div>
+<!-- Hero Card: Total Notifications -->
+<section class="relative overflow-hidden rounded-3xl bg-surface-container p-6 ring-1 ring-outline-variant/15">
+<div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[120px]" data-icon="monitoring">monitoring</span>
+</div>
+<div class="relative z-10">
+<h3 class="text-on-surface-variant text-sm font-medium mb-1">Total Notifications</h3>
+<div class="flex items-baseline gap-3">
+<span class="text-5xl font-headline font-extrabold tracking-tighter bg-gradient-to-br from-primary to-primary-container bg-clip-text text-transparent">47</span>
+<span class="text-secondary font-bold text-lg">Today</span>
+</div>
+<div class="mt-4 flex items-center gap-2 text-emerald-400 bg-emerald-400/10 w-fit px-3 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+<span>12% vs yesterday</span>
+</div>
+<!-- Mini Chart Decorative -->
+<div class="mt-8 h-12 w-full flex items-end gap-1">
+<div class="flex-1 bg-primary/20 h-[40%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[60%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[30%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[80%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[50%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary/20 h-[90%] rounded-t-sm"></div>
+<div class="flex-1 bg-primary-container h-[100%] rounded-t-sm shadow-[0_0_15px_rgba(77,142,255,0.4)]"></div>
+</div>
+</div>
+</section>
+<!-- Top Apps Section -->
+<section class="space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="font-headline font-bold text-lg">Dominant Sources</h3>
+<span class="text-primary text-xs font-bold uppercase tracking-wider">View Full Map</span>
+</div>
+<div class="space-y-3">
+<!-- App Item 1 -->
+<div class="p-4 bg-surface-container-high rounded-2xl flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center ring-1 ring-outline-variant/20">
+<img alt="WhatsApp" class="w-7 h-7" data-alt="WhatsApp mobile app icon with familiar green speech bubble design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Ud3bOweW10FQUTNxJB9X01zaV8Zgh6TepmzniwUnMyG2UgNPCcrDn21P4cAb-8aFfsR8FKdgx0WosGXMGNrCv4MxVqkL2ZeVkwq8iCjwB-L2nYt-gyjhdaeuNCyly5xdrmIRn5rBZ7fynF7vZ2abA3A6n0LtIWSiWqxAJtBNnX56PuxhiWZsGm-30fe_ecrjIoyg04fsGq6RXp7O_Tq8_sd5NbQIoyUZ3B6UtmsQBGFjKo3W5LDBfebAcbcxJVhdkEfRi2ei99EN"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<span class="font-bold text-sm">WhatsApp</span>
+<span class="font-bold text-xs text-on-surface-variant">18 alerts</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[85%] rounded-full shadow-[0_0_8px_rgba(69,216,237,0.3)]"></div>
+</div>
+</div>
+</div>
+<!-- App Item 2 -->
+<div class="p-4 bg-surface-container-high rounded-2xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center ring-1 ring-outline-variant/20">
+<img alt="Instagram" class="w-7 h-7" data-alt="Instagram app icon with vibrant colorful camera silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHibLVuc9aLgysdY15k0cfE5bgWGJRqoX0VpmwpZqA3pPXm1kI7YIlSGCJjbCR3DevCYrlIGOBff2EhntbuiGBeqofXjjEP7Wdms8Fz_tD_xxg2Zqg4h3Haany_EpbeGzLP7VDnXzbgnCvadhJwTvHQtw_HnUij_LgW7aee8pR8qGff1mdU8wojmW2PTE-IjBw-GDjmkKumLrjyJv95Cg4D-Y_1bAHEXOcH7xmGJQ0lWr4_UaLAnoP0rlYfeSLFFplWc6caC56miuP"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-end mb-2">
+<span class="font-bold text-sm">Instagram</span>
+<span class="font-bold text-xs text-on-surface-variant">12 alerts</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[55%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Breakdown (Bento Style) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 bg-surface-container p-6 rounded-3xl ring-1 ring-outline-variant/15">
+<h3 class="font-headline font-bold text-lg mb-6">Category Breakdown</h3>
+<div class="flex items-center gap-8">
+<!-- Donut Chart Mock -->
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full rotate-[-90deg]" viewbox="0 0 36 36">
+<circle class="stroke-surface-container-lowest" cx="18" cy="18" fill="none" r="15.9" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#adc6ff" stroke-dasharray="60 100" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#ebc23e" stroke-dasharray="20 100" stroke-dashoffset="-60" stroke-width="4"></circle>
+<circle cx="18" cy="18" fill="none" r="15.9" stroke="#45d8ed" stroke-dasharray="15 100" stroke-dashoffset="-80" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-xl font-bold font-headline">Vault</span>
+</div>
+</div>
+<div class="space-y-3 flex-1">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Social</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Finance</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Security</span>
+</div>
+</div>
+</div>
+</div>
+<!-- OTP Stats Card -->
+<div class="col-span-2 bg-gradient-to-br from-tertiary/10 to-transparent p-6 rounded-3xl ring-1 ring-tertiary/20">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<span class="text-tertiary text-[10px] font-bold uppercase tracking-[0.2em]">Transaction Security</span>
+<h4 class="font-headline font-extrabold text-xl">OTP Tokens</h4>
+<p class="text-xs text-on-surface-variant">8 security codes intercepted &amp; secured today.</p>
+</div>
+<span class="material-symbols-outlined text-tertiary p-2 bg-tertiary/10 rounded-full" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+<!-- Peak Activity Hours -->
+<section class="bg-surface-container-lowest p-6 rounded-3xl ring-1 ring-outline-variant/10">
+<h3 class="font-headline font-bold text-lg mb-6">Peak Traffic</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold text-on-surface-variant w-8">9AM</span>
+<div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/40 w-[40%]"></div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold text-on-surface-variant w-8">12PM</span>
+<div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/60 w-[75%]"></div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold text-on-surface-variant w-8">6PM</span>
+<div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[95%] shadow-[0_0_12px_rgba(173,198,255,0.4)]"></div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-[10px] font-bold text-on-surface-variant w-8">10PM</span>
+<div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/20 w-[20%]"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-zinc-950/80 backdrop-blur-2xl z-50 rounded-t-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.8)]">
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="home_storage">home_storage</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Search</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-blue-600/10 text-blue-400 rounded-xl px-5 py-2 ring-1 ring-blue-500/20 active:scale-110 transition-all">
+<span class="material-symbols-outlined mb-1" data-icon="monitoring" data-weight="fill" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Analytics</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Settings</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#131313",
+              "tertiary": "#ebc23e",
+              "surface-bright": "#3a3939",
+              "primary-container": "#4d8eff",
+              "inverse-on-surface": "#313030",
+              "surface-container-low": "#1c1b1b",
+              "on-secondary": "#00363d",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-fixed": "#241a00",
+              "on-tertiary-container": "#4e3d00",
+              "surface-container-lowest": "#0e0e0e",
+              "on-secondary-fixed-variant": "#004f58",
+              "background": "#0A0A0A",
+              "error-container": "#93000a",
+              "primary": "#adc6ff",
+              "on-secondary-fixed": "#001f24",
+              "tertiary-fixed-dim": "#ebc23e",
+              "tertiary-fixed": "#ffe087",
+              "on-secondary-container": "#00444d",
+              "on-background": "#e5e2e1",
+              "primary-fixed": "#d8e2ff",
+              "surface-container": "#201f1f",
+              "secondary-fixed": "#98f0ff",
+              "on-primary-fixed-variant": "#004495",
+              "inverse-primary": "#005ac2",
+              "surface-container-highest": "#353534",
+              "inverse-surface": "#e5e2e1",
+              "on-surface-variant": "#c2c6d6",
+              "secondary": "#45d8ed",
+              "outline-variant": "#424754",
+              "surface-container-high": "#2a2a2a",
+              "primary-fixed-dim": "#adc6ff",
+              "on-primary-fixed": "#001a42",
+              "secondary-container": "#00bacd",
+              "surface-tint": "#adc6ff",
+              "secondary-fixed-dim": "#45d8ed",
+              "surface-variant": "#353534",
+              "on-primary-container": "#00285d",
+              "on-tertiary-fixed-variant": "#574500",
+              "on-primary": "#002e6a",
+              "error": "#ffb4ab",
+              "on-error": "#690005",
+              "on-surface": "#e5e2e1",
+              "on-tertiary": "#3c2f00",
+              "surface": "#131313",
+              "tertiary-container": "#cda721",
+              "outline": "#8c909f"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .press-scale-95:active { transform: scale(0.95); }
+      ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(68,138,255,0.06)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center rounded-xl bg-blue-600/10 text-blue-500">
+<span class="material-symbols-outlined text-[28px]">shield</span>
+</div>
+<div class="flex flex-col">
+<h1 class="font-headline text-xl font-extrabold tracking-tighter text-zinc-100">Vault</h1>
+<span class="font-label text-[10px] uppercase tracking-[0.15em] text-blue-400 font-bold">243 notifications saved</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-zinc-800/50 transition-colors press-scale-95 duration-200">
+<span class="material-symbols-outlined text-zinc-400">search</span>
+</button>
+<div class="w-9 h-9 rounded-full overflow-hidden border-2 border-zinc-800">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="close-up portrait of a digital security expert profile avatar with a clean professional aesthetic and dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOqLFV377k6Ei-lvTdLY4wUr0HaweAgU9NfqvQknS_FInNsmiwMRbgnthcboDFD-2QX7j0ISxxQuQolNg2HzQtY1Ejhn5k_WV89wNTZIlUf-QOaANFiOIz42D79ePmlLcW-nHnJUFbKfoyjwgSiRLsiBjbiscXyA4aSJrzilxHjSsH0Gvm57HrXdknYeuge62nmvGLwzySbYJvP308x8at82u_NcWW3dXLi_tZzyx9n21mkhXdOqxwRwkwJrXCokxBG16ja1n0gish"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-5 max-w-[390px] mx-auto min-h-screen">
+<!-- Search Bar M3 Style -->
+<div class="mb-6">
+<div class="flex items-center gap-3 bg-surface-container-high px-4 py-3.5 rounded-[28px] shadow-inner">
+<span class="material-symbols-outlined text-outline">menu</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-outline w-full text-sm font-medium" placeholder="Search in your vault..." type="text"/>
+<span class="material-symbols-outlined text-outline">mic</span>
+</div>
+</div>
+<!-- Quick Stats Bar -->
+<div class="grid grid-cols-3 gap-3 mb-6">
+<div class="bg-surface-container-low p-4 rounded-2xl flex flex-col gap-1 items-start">
+<span class="font-headline text-2xl font-bold text-primary tracking-tight">47</span>
+<span class="font-label text-[10px] text-zinc-500 font-bold uppercase tracking-wider">Today</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl flex flex-col gap-1 items-start ring-1 ring-tertiary/10">
+<span class="font-headline text-2xl font-bold text-tertiary tracking-tight">3</span>
+<span class="font-label text-[10px] text-zinc-500 font-bold uppercase tracking-wider">OTPs</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-2xl flex flex-col gap-1 items-start">
+<span class="font-headline text-2xl font-bold text-on-surface-variant tracking-tight">12</span>
+<span class="font-label text-[10px] text-zinc-500 font-bold uppercase tracking-wider">Pinned</span>
+</div>
+</div>
+<!-- Category Chips -->
+<div class="flex overflow-x-auto gap-2 mb-8 no-scrollbar -mx-2 px-2">
+<button class="flex-shrink-0 px-5 py-2 bg-primary text-on-primary rounded-full text-sm font-semibold tracking-tight">All</button>
+<button class="flex-shrink-0 px-5 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-semibold tracking-tight hover:bg-zinc-800 transition-colors">OTPs</button>
+<button class="flex-shrink-0 px-5 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-semibold tracking-tight hover:bg-zinc-800 transition-colors">Banking</button>
+<button class="flex-shrink-0 px-5 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-semibold tracking-tight hover:bg-zinc-800 transition-colors">Messaging</button>
+<button class="flex-shrink-0 px-5 py-2 bg-surface-container-high text-on-surface-variant rounded-full text-sm font-semibold tracking-tight hover:bg-zinc-800 transition-colors">Shopping</button>
+</div>
+<!-- Timeline -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-1 mb-2">
+<h2 class="font-headline font-bold text-on-surface-variant tracking-wide text-xs uppercase">Today</h2>
+<button class="text-[10px] text-primary font-bold uppercase tracking-widest">Clear All</button>
+</div>
+<!-- Notification: Amazon (Pinned) -->
+<div class="bg-surface-container p-4 rounded-xl relative overflow-hidden group hover:bg-surface-bright transition-all duration-300">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-lg bg-zinc-800 flex items-center justify-center flex-shrink-0">
+<img alt="Amazon" class="w-6 h-6" data-alt="minimalist logo icon of a logistics and delivery company on a dark grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE5G4OIP4b6tO_WtOXUbSRLvtmIV1Wa1H2yuzl9SJHN6cNLQFxvC0aiV-0HPK4HEsmLhm4yeue56QuaAz4dX_pnKMpWuPbhGoNJW_uqZcg-rRIpptMJNXjhSapE0Qb7vas32YzJOQwiTnEBXa_S7psQpbZP945QexQ2iJyp_aDeclwT2OCFycjj5V1Uvi0h-9bpI65AR_SaSolT1g45Gk7WU5S0KoptLI7_ii-GopwIx3ViQnPndjDcv5rqKsamiqUtNs9F6d0umQK"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<span class="text-[11px] font-bold text-outline uppercase tracking-wider">Amazon • 10:24 AM</span>
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">push_pin</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface mb-0.5">Package Out for Delivery</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">Your package with order ending in #4092 is out for delivery with our carrier partner.</p>
+</div>
+</div>
+</div>
+<!-- Notification: Paytm (OTP Highlighted) -->
+<div class="bg-surface-container p-4 rounded-xl hover:bg-surface-bright transition-all duration-300">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-lg bg-blue-900/30 flex items-center justify-center flex-shrink-0">
+<img alt="Paytm" class="w-6 h-6" data-alt="vibrant blue payment gateway app icon with metallic accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDds9c_w-HXVZzBaiG0Wjt-3W7JetSvj5d9XgZn35_TEzSFcUq6XdQnG0lNldW85d5j3HBWD8Lmoro2X1im62yDQbgEC20Xw8QUHdjmEKupidDrAGtGI8bBF55bDhhHJdWbi61wB0IOyzzLAdyazUkrvZMCuaHr04VqjXPKt2iHuMLEROYtWEMBkjWiGgZNBoTSwzx9jjAQJapAORsGVYxqJrYhWzruA7Mc9CVMaVzGciPu5HztGOdHpIuRSMqzyQdKUDduTHn7vZhD"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<span class="text-[11px] font-bold text-outline uppercase tracking-wider">Paytm • 09:12 AM</span>
+<div class="w-1.5 h-1.5 bg-secondary rounded-full shadow-[0_0_8px_#45d8ed]"></div>
+</div>
+<h3 class="text-sm font-bold text-on-surface mb-0.5">Login Verification</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed mb-3">Use the OTP below to complete your login. Do not share it with anyone.</p>
+<!-- OTP Extraction Section -->
+<div class="bg-secondary-container/20 rounded-lg p-3 flex items-center justify-between border border-secondary/20">
+<div class="flex flex-col">
+<span class="text-[8px] text-secondary font-bold uppercase tracking-widest mb-0.5">Extracted OTP</span>
+<span class="text-lg font-headline font-extrabold tracking-[0.4em] text-on-surface">409211</span>
+</div>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-full text-xs font-bold flex items-center gap-2 press-scale-95 transition-transform">
+<span class="material-symbols-outlined text-base">content_copy</span>
+                                COPY
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification: WhatsApp -->
+<div class="bg-surface-container p-4 rounded-xl hover:bg-surface-bright transition-all duration-300">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-lg bg-green-900/30 flex items-center justify-center flex-shrink-0">
+<img alt="WhatsApp" class="w-6 h-6" data-alt="clean message bubble icon on a dark emerald background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYvpflXxDu2hT79SWibO5HsHfPl0qujxlmPoGJSYlBsBUxri903sDg-Yy5p2R6kr_zD4GkGeI8aBBMhWBCFg8cjjVXN6Ll1WPnf4ePQcPDjBOF1GvNwCLNDZQCdHo1OTiaUTrBfDaSaQCX6pGWb66_yaMXbQnJJ98I80iPGvoNltud0HSzndRNDzuDQZZVUGHyEQWfKFplsDsAeHc8GjH5kw2W0jyS0LNYEGjF3Lt6UxAQr-Vm0o7ty3_tGsN-fP2AtV5EvCNEps3R"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<span class="text-[11px] font-bold text-outline uppercase tracking-wider">WhatsApp • 08:45 AM</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface mb-0.5">Sarah Miller</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed line-clamp-2">"Hey, are we still meeting for the architectural review at the vault headquarters later today?"</p>
+</div>
+</div>
+</div>
+<!-- Notification: Instagram -->
+<div class="bg-surface-container p-4 rounded-xl hover:bg-surface-bright transition-all duration-300">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-lg bg-purple-900/30 flex items-center justify-center flex-shrink-0">
+<img alt="Instagram" class="w-6 h-6" data-alt="abstract camera lens icon with purple and orange gradient hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAne1DPJJ0MDw6XPjHditwRR2a1OtdYDcCFxi0oktcB8YJMTJKNFYFv-JsR23soc3D295bJ4MTxxJ08ahVITisv30wVJ3ZcMSMk_5z-KM9dDmckz-tLy552a7WAmJpPtDOLlFXZ7j0QE4pFyE4PTsuQ4joz7vmPAs9z3XtuuZZm4WVY8ckbQMFU3XwnkNyHsExZ_WwOdnqLcNoYZwxP43QZHd2Ltid4ybJtc1zQajgF7pFA1UPmsHDXtIudh0Zxj4WdTftOXpirYQtJ"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<span class="text-[11px] font-bold text-outline uppercase tracking-wider">Instagram • 07:30 AM</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface mb-0.5">New Interaction</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">@design_daily and 4 others liked your recent post: "Designing the Sentinel Paradigm".</p>
+</div>
+</div>
+</div>
+<!-- Notification: Gmail -->
+<div class="bg-surface-container p-4 rounded-xl hover:bg-surface-bright transition-all duration-300">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-lg bg-red-900/30 flex items-center justify-center flex-shrink-0">
+<img alt="Gmail" class="w-6 h-6" data-alt="red minimalist envelope icon with soft glow on dark surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGidxocCrJ6lIyQhu1HCUNTZJowOr_CU9CCZwEqzzYM2Z1m8TgeP67xIKE6dhQQ4oI4ieyYDHTgAtQngtrUEWWAGpp0PiL5W1vNme3-gt62ZwIEokR_ef_p5LNvwYxV17hmP6lIa6ozM30XJUHOngucm66l-8PIL34wHIsgJz4wn5FK9w_pE918vAz6vqix3x0tt4x9AaQcNftaV4_pOehyRLQ-tgRI9h3QxL4q0EQXw13qcbPx5CWwzqOU-On2zsxyK61I7iHKTLe"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<span class="text-[11px] font-bold text-outline uppercase tracking-wider">Gmail • 06:15 AM</span>
+</div>
+<h3 class="text-sm font-bold text-on-surface mb-0.5">GitHub Security</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed line-clamp-2">[Security] A new personal access token (classic) was recently created for your account.</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center py-6">
+<div class="h-[1px] w-8 bg-zinc-800"></div>
+<span class="text-[10px] text-zinc-600 font-bold uppercase tracking-[0.3em] px-4">End of Feed</span>
+<div class="h-[1px] w-8 bg-zinc-800"></div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-zinc-950/80 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.8)] z-50 rounded-t-2xl">
+<button class="flex flex-col items-center justify-center bg-blue-600/10 text-blue-400 rounded-xl px-5 py-2 ring-1 ring-blue-500/20 active:scale-110 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home_storage</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all active:scale-110 duration-200">
+<span class="material-symbols-outlined mb-1">search</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all active:scale-110 duration-200">
+<span class="material-symbols-outlined mb-1">monitoring</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Analytics</span>
+</button>
+<button class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all active:scale-110 duration-200">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest">Settings</span>
+</button>
+</nav>
+<!-- FAB -->
+<button class="fixed right-6 bottom-28 w-14 h-14 rounded-2xl bg-gradient-to-br from-primary to-primary-container text-on-primary shadow-[0_8px_24px_rgba(77,142,255,0.3)] flex items-center justify-center press-scale-95 transition-transform z-40">
+<span class="material-symbols-outlined text-3xl">filter_list</span>
+</button>
+</body></html>

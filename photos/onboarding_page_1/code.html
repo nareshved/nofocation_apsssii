@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#131313",
+                        "tertiary": "#ebc23e",
+                        "surface-bright": "#3a3939",
+                        "primary-container": "#4d8eff",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#00363d",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#241a00",
+                        "on-tertiary-container": "#4e3d00",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed-variant": "#004f58",
+                        "background": "#0A0A0A",
+                        "error-container": "#93000a",
+                        "primary": "#adc6ff",
+                        "on-secondary-fixed": "#001f24",
+                        "tertiary-fixed-dim": "#ebc23e",
+                        "tertiary-fixed": "#ffe087",
+                        "on-secondary-container": "#00444d",
+                        "on-background": "#e5e2e1",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed": "#98f0ff",
+                        "on-primary-fixed-variant": "#004495",
+                        "inverse-primary": "#005ac2",
+                        "surface-container-highest": "#353534",
+                        "inverse-surface": "#e5e2e1",
+                        "on-surface-variant": "#c2c6d6",
+                        "secondary": "#45d8ed",
+                        "outline-variant": "#424754",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed-dim": "#adc6ff",
+                        "on-primary-fixed": "#001a42",
+                        "secondary-container": "#00bacd",
+                        "surface-tint": "#adc6ff",
+                        "secondary-fixed-dim": "#45d8ed",
+                        "surface-variant": "#353534",
+                        "on-primary-container": "#00285d",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary": "#002e6a",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "on-surface": "#e5e2e1",
+                        "on-tertiary": "#3c2f00",
+                        "surface": "#131313",
+                        "tertiary-container": "#cda721",
+                        "outline": "#8c909f"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; color: #e5e2e1; }
+        .glass-panel {
+            background: rgba(53, 53, 52, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #adc6ff 0%, #4d8eff 100%);
+        }
+        .shield-glow {
+            filter: drop-shadow(0 0 15px rgba(68, 138, 255, 0.3));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen max-w-[390px] mx-auto overflow-hidden font-body relative">
+<!-- Safe Area Header -->
+<header class="pt-12 px-6 flex justify-end items-center w-full">
+<button class="text-[14px] font-medium text-on-surface-variant font-label hover:text-on-surface transition-colors">
+            Skip
+        </button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center px-8 text-center pt-10">
+<!-- Hero Illustration Area (280x280dp) -->
+<div class="relative w-[280px] h-[280px] flex items-center justify-center mb-12">
+<!-- Large Shield Outline (Background) -->
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-[240px] text-primary/30 shield-glow" style="font-variation-settings: 'wght' 200;">
+                    shield
+                </span>
+</div>
+<!-- Stacked Notification Cards (Bento/Asymmetric Style) -->
+<div class="relative w-full h-full">
+<!-- Card 1: Bank (Amber) -->
+<div class="absolute top-10 -left-2 w-52 glass-panel rounded-xl p-3 border-l-4 border-tertiary shadow-2xl transform -rotate-3">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">account_balance</span>
+<span class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">Secure Bank</span>
+</div>
+<div class="h-2 w-24 bg-on-surface/10 rounded-full mb-1"></div>
+<div class="h-2 w-16 bg-on-surface/5 rounded-full"></div>
+</div>
+<!-- Card 2: Message (Blue) -->
+<div class="absolute top-28 right-0 w-56 glass-panel rounded-xl p-4 border-l-4 border-primary shadow-2xl z-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-[18px] text-primary">chat_bubble</span>
+<span class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider">Messages</span>
+</div>
+<div class="h-3 w-32 bg-on-surface/20 rounded-full mb-2"></div>
+<div class="h-3 w-20 bg-on-surface/10 rounded-full"></div>
+</div>
+<!-- Card 3: Success (Green/Secondary) -->
+<div class="absolute bottom-8 left-4 w-48 glass-panel rounded-xl p-3 border-l-4 border-secondary shadow-2xl transform rotate-2">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span class="text-[10px] font-semibold text-on-surface-variant uppercase tracking-wider">OTP Received</span>
+</div>
+<div class="h-2 w-28 bg-on-surface/10 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Copy Content -->
+<div class="space-y-4">
+<h1 class="text-[32px] font-extrabold font-headline leading-tight tracking-tight text-white">
+                Save Every Notification
+            </h1>
+<p class="text-[16px] leading-relaxed text-on-surface-variant font-body px-2">
+                Your notifications are automatically captured and stored forever. No more missed OTPs, bank alerts, or important messages.
+            </p>
+</div>
+</main>
+<!-- Footer Controls -->
+<footer class="px-6 pb-12 space-y-8">
+<!-- Page Indicators -->
+<div class="flex justify-center items-center gap-2">
+<div class="w-6 h-2 rounded-full primary-gradient"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-highest"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-highest"></div>
+</div>
+<!-- Action Button -->
+<button class="w-full h-14 primary-gradient rounded-full flex items-center justify-center gap-2 group transition-transform active:scale-95">
+<span class="text-on-primary text-[16px] font-bold font-headline">Next</span>
+<span class="material-symbols-outlined text-on-primary text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</footer>
+<!-- Decorative background elements -->
+<div class="absolute top-1/4 -right-20 w-64 h-64 bg-primary/5 blur-[100px] rounded-full -z-10"></div>
+<div class="absolute bottom-0 -left-20 w-80 h-80 bg-secondary/5 blur-[120px] rounded-full -z-10"></div>
+</body></html>

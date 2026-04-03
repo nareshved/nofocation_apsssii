@@ -1,0 +1,52 @@
+name: nofocation_apsssii
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Database
+  sqflite: ^2.3.2
+  path: ^1.8.3
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Security
+  flutter_secure_storage: ^10.0.0
+  local_auth: ^3.0.0
+
+  # Export
+  pdf: ^3.10.4
+  csv: ^5.1.1
+  path_provider: ^2.1.1
+  open_filex: ^4.3.2
+
+  # Utils
+  intl: ^0.20.2
+
+  # Sharing
+  share_plus: ^8.0.3
+
+  # Internationalization
+  flutter_localizations:
+    sdk: flutter
+
+  # Shared Preferences
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

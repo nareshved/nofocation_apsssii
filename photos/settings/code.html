@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#3c2f00",
+              "surface-variant": "#353534",
+              "surface-container-highest": "#353534",
+              "tertiary": "#ebc23e",
+              "surface-container": "#201f1f",
+              "surface-dim": "#131313",
+              "surface-container-low": "#1c1b1b",
+              "secondary": "#45d8ed",
+              "background": "#131313",
+              "on-primary-fixed-variant": "#004495",
+              "error-container": "#93000a",
+              "primary": "#adc6ff",
+              "inverse-surface": "#e5e2e1",
+              "outline": "#8c909f",
+              "surface-container-high": "#2a2a2a",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-container": "#00bacd",
+              "on-secondary-container": "#00444d",
+              "tertiary-fixed": "#ffe087",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary-container": "#4d8eff",
+              "on-secondary-fixed-variant": "#004f58",
+              "on-surface-variant": "#c2c6d6",
+              "on-secondary": "#00363d",
+              "on-error": "#690005",
+              "tertiary-fixed-dim": "#ebc23e",
+              "primary-fixed-dim": "#adc6ff",
+              "primary-fixed": "#d8e2ff",
+              "outline-variant": "#424754",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#3a3939",
+              "surface": "#131313",
+              "on-error-container": "#ffdad6",
+              "on-background": "#e5e2e1",
+              "on-tertiary-container": "#4e3d00",
+              "on-surface": "#e5e2e1",
+              "inverse-primary": "#005ac2",
+              "secondary-fixed-dim": "#45d8ed",
+              "error": "#ffb4ab",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-container": "#cda721",
+              "on-primary-fixed": "#001a42",
+              "on-primary-container": "#00285d",
+              "secondary-fixed": "#98f0ff",
+              "on-primary": "#002e6a",
+              "on-secondary-fixed": "#001f24",
+              "surface-tint": "#adc6ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { background-color: #0A0A0A; }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-panel {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .pulse-indicator {
+        box-shadow: 0 0 12px #00bacd;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-on-surface antialiased min-h-screen">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-zinc-950/60 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(68,138,255,0.06)] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-blue-500">shield</span>
+<span class="font-manrope tracking-tight text-zinc-100 text-2xl font-bold tracking-tighter text-blue-500">Vault</span>
+</div>
+<div class="text-zinc-100 font-headline font-bold text-lg">Settings</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden ring-1 ring-outline-variant/30">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="close up stylized avatar portrait of a modern digital user with a minimalist tech aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWGEA1wfJX8cD7HoAPqBPwdx18Vo9iFxGyLQhx1LMAPcFZCWoGXljN92f_SbwuArh2paoHd6j6aXvP5wCQR4XQ6arGj8vrzvRVcjo-GqTFMtqTdhKAfB8KgZ7mpmtoPCH43qkrkeuxcJomSUB0Eq10yYNBY07EMZeJg1nmG4f7I1g-9KG5RjXb3aR2pwGGZqLmk0l-0RtcOqzU_CSUdDkx71Ydj8dumLOBnj9gwonMoX6i-V9eQKHeeLOTTGjbSKqU0uf7EkSF9czV"/>
+</div>
+</nav>
+<!-- Content Canvas -->
+<main class="pt-24 pb-[140px] px-4 space-y-6 max-w-[390px] mx-auto">
+<!-- Profile Card -->
+<div class="bg-surface-container rounded-xl p-5 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-secondary opacity-20 text-6xl rotate-12">verified_user</span>
+</div>
+<div class="flex items-center gap-4 mb-4 relative z-10">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary-container p-[2px]">
+<div class="w-full h-full rounded-full bg-surface-container-lowest flex items-center justify-center overflow-hidden">
+<img alt="User Avatar" class="w-full h-full" data-alt="minimalist user avatar illustration in cool tones matching a cyber security app aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBGTd4fD5Bk0Y9p1ZgmJFL0wTmheabwZJSSdzRSKOimV0kCn7bQW7x99JkJXczxDl-YrOI3DfgEDU_JbANNF4nOTEA75Sva54hhYPQEEqb97tueWe3Xe22_MmGiMYBDUKvQaQaji9WxrNtupzo1xPUPxaQjEFahVWSMhY3sqMrLRWjobL-Qcj6u0kgxc5g20w7L7q8mGOenwh110hv6rI_9HQ9s2osr7gjRtK9pUZ8TZfxpPDWhkeCKaLB7QgP-3ezBUAgZv_VhJXw"/>
+</div>
+</div>
+<div>
+<h2 class="font-headline text-xl font-bold text-on-surface">Alex Sentinel</h2>
+<p class="text-on-surface-variant text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">smartphone</span>
+                        iPhone 15 Pro • iOS 17.4
+                    </p>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-label text-[11px] font-semibold uppercase tracking-widest text-tertiary">Saving since Nov 2023</span>
+<button class="text-primary text-xs font-semibold hover:bg-primary/10 px-3 py-1 rounded-full transition-colors">Edit Profile</button>
+</div>
+</div>
+<!-- App Stats Mini Cards -->
+<div class="grid grid-cols-3 gap-3">
+<div class="bg-surface-container-low rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<span class="text-secondary font-headline text-xl font-extrabold tracking-tight">12.4K</span>
+<span class="text-on-surface-variant text-[10px] font-semibold uppercase tracking-wider mt-1">Saved</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<span class="text-primary font-headline text-xl font-extrabold tracking-tight">48</span>
+<span class="text-on-surface-variant text-[10px] font-semibold uppercase tracking-wider mt-1">Apps</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 flex flex-col items-center justify-center text-center">
+<span class="text-tertiary font-headline text-xl font-extrabold tracking-tight">84MB</span>
+<span class="text-on-surface-variant text-[10px] font-semibold uppercase tracking-wider mt-1">Used</span>
+</div>
+</div>
+<!-- Settings Sections -->
+<div class="space-y-4">
+<!-- Notification Settings -->
+<section>
+<div class="px-2 mb-3">
+<h3 class="font-headline text-sm font-bold text-on-surface-variant tracking-wide uppercase">Notification Settings</h3>
+</div>
+<div class="bg-surface-container-low rounded-xl ring-1 ring-outline-variant/10 overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">auto_mode</span>
+<span class="text-sm font-medium">Auto-save notifications</span>
+</div>
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-3 h-3 bg-on-primary rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">password</span>
+<span class="text-sm font-medium">OTP detection</span>
+</div>
+<div class="w-10 h-5 bg-zinc-800 rounded-full relative">
+<div class="absolute left-1 top-1 w-3 h-3 bg-zinc-500 rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">history</span>
+<span class="text-sm font-medium">Retention Period</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">30 Days</span>
+</div>
+</div>
+</section>
+<!-- Privacy & Security -->
+<section>
+<div class="px-2 mb-3">
+<h3 class="font-headline text-sm font-bold text-on-surface-variant tracking-wide uppercase">Privacy &amp; Security</h3>
+</div>
+<div class="bg-surface-container-low rounded-xl ring-1 ring-outline-variant/10 overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">lock</span>
+<span class="text-sm font-medium">App Lock</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-sm">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">visibility_off</span>
+<span class="text-sm font-medium">Hide Sensitive Content</span>
+</div>
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-3 h-3 bg-on-primary rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Data Management -->
+<section>
+<div class="px-2 mb-3">
+<h3 class="font-headline text-sm font-bold text-on-surface-variant tracking-wide uppercase">Data Management</h3>
+</div>
+<div class="bg-surface-container-low rounded-xl ring-1 ring-outline-variant/10 overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">file_export</span>
+<span class="text-sm font-medium">Export History</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">CSV/JSON</span>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3 text-error">
+<span class="material-symbols-outlined">delete_forever</span>
+<span class="text-sm font-medium">Clear All History</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Appearance -->
+<section>
+<div class="px-2 mb-3">
+<h3 class="font-headline text-sm font-bold text-on-surface-variant tracking-wide uppercase">Appearance</h3>
+</div>
+<div class="bg-surface-container-low rounded-xl ring-1 ring-outline-variant/10 overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">dark_mode</span>
+<span class="text-sm font-medium">Theme</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">Vault Dark</span>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">palette</span>
+<span class="text-sm font-medium">Accent Color</span>
+</div>
+<div class="w-4 h-4 rounded-full bg-secondary ring-4 ring-secondary/20"></div>
+</div>
+</div>
+</section>
+<!-- About -->
+<section>
+<div class="bg-surface-container-low rounded-xl ring-1 ring-outline-variant/10 overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">info</span>
+<span class="text-sm font-medium">About Notification Vault</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">v2.4.0</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-zinc-950/80 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.8)] rounded-t-2xl z-50">
+<a class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all" href="#">
+<span class="material-symbols-outlined">home_storage</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-500 px-5 py-2 hover:text-blue-300 transition-all" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Analytics</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-600/10 text-blue-400 rounded-xl px-5 py-2 ring-1 ring-blue-500/20 active:scale-110 duration-200 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-widest mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

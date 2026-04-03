@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#3c2f00",
+              "surface-variant": "#353534",
+              "surface-container-highest": "#353534",
+              "tertiary": "#ebc23e",
+              "surface-container": "#201f1f",
+              "surface-dim": "#131313",
+              "surface-container-low": "#1c1b1b",
+              "secondary": "#45d8ed",
+              "background": "#0A0A0A",
+              "on-primary-fixed-variant": "#004495",
+              "error-container": "#93000a",
+              "primary": "#adc6ff",
+              "inverse-surface": "#e5e2e1",
+              "outline": "#8c909f",
+              "surface-container-high": "#2a2a2a",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-container": "#00bacd",
+              "on-secondary-container": "#00444d",
+              "tertiary-fixed": "#ffe087",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary-container": "#4d8eff",
+              "on-secondary-fixed-variant": "#004f58",
+              "on-surface-variant": "#c2c6d6",
+              "on-secondary": "#00363d",
+              "on-error": "#690005",
+              "tertiary-fixed-dim": "#ebc23e",
+              "primary-fixed-dim": "#adc6ff",
+              "primary-fixed": "#d8e2ff",
+              "outline-variant": "#424754",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#3a3939",
+              "surface": "#131313",
+              "on-error-container": "#ffdad6",
+              "on-background": "#e5e2e1",
+              "on-tertiary-container": "#4e3d00",
+              "on-surface": "#e5e2e1",
+              "inverse-primary": "#005ac2",
+              "secondary-fixed-dim": "#45d8ed",
+              "error": "#ffb4ab",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-container": "#cda721",
+              "on-primary-fixed": "#001a42",
+              "on-primary-container": "#00285d",
+              "secondary-fixed": "#98f0ff",
+              "on-primary": "#002e6a",
+              "on-secondary-fixed": "#001f24",
+              "surface-tint": "#adc6ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .press-scale-95:active { transform: scale(0.95); }
+        .glass-header {
+            background: rgba(10, 10, 10, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .custom-scrollbar::-webkit-scrollbar { width: 0px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container/30">
+<!-- Top App Bar -->
+<nav class="fixed top-0 w-full z-50 glass-header px-4 py-4 flex items-center justify-between">
+<button class="p-2 press-scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline text-lg font-bold tracking-tight text-on-surface">App Filter</h1>
+<button class="p-2 press-scale-95 text-primary flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">select_all</span>
+</button>
+</nav>
+<main class="pt-20 pb-28 px-4 max-w-[390px] mx-auto min-h-screen">
+<!-- Header Section -->
+<header class="mb-6">
+<p class="text-on-surface-variant text-sm font-medium leading-relaxed">Choose which apps to track...</p>
+</header>
+<!-- Search Bar -->
+<div class="mb-6 relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-full py-3 pl-12 pr-4 text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-secondary transition-all outline-none" placeholder="Search apps" type="text"/>
+</div>
+<!-- Quick Stats Bento -->
+<div class="grid grid-cols-2 gap-3 mb-8">
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-1 ring-1 ring-outline-variant/10">
+<span class="text-secondary font-headline text-2xl font-extrabold">45</span>
+<span class="text-on-surface-variant text-[11px] font-bold uppercase tracking-widest">apps installed</span>
+</div>
+<div class="bg-primary/5 p-4 rounded-xl flex flex-col gap-1 ring-1 ring-primary/20">
+<span class="text-primary font-headline text-2xl font-extrabold">32</span>
+<span class="text-on-surface-variant text-[11px] font-bold uppercase tracking-widest">tracked</span>
+</div>
+</div>
+<!-- Categories -->
+<section class="space-y-8">
+<!-- Category: Social -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-headline text-xs font-extrabold uppercase tracking-[0.15em] text-tertiary">Social</h2>
+<span class="h-[1px] flex-1 bg-surface-container-highest ml-4"></span>
+</div>
+<div class="space-y-3">
+<!-- App Item: Discord -->
+<div class="flex items-center justify-between p-4 bg-surface-container rounded-xl ring-1 ring-outline-variant/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Discord application logo icon with deep blue background and abstract geometric white controller shape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLOrUFjZgORvgdJR9Npwb4rc6g77BlEMPimL0FKv8OXYofR_JvL_ceHaPBVlUjwTvtPPDl1iQRsPkd7KjDZeAX8QfpxF5VU1KmAju_HsrchhcZZB8Fcfl6-Zf2pey-dMfZG1AxLNPyInJkkLgVu0hEqgIier1Pm72mKRfJ0MwaOKekb6N72xWpZeH3dykn33xmHuVfD-BpaaDy7jr7jGqUvf9k9MN24GAdBo2ED2gDNckrMJfjh6igSyaCIxJEyxMuJB_Moi-nXctb"/>
+</div>
+<div>
+<h3 class="font-semibold text-on-surface text-sm">Discord</h3>
+<p class="text-xs text-on-surface-variant">1,240 vaults</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+<!-- App Item: Slack -->
+<div class="flex items-center justify-between p-4 bg-surface-container rounded-xl ring-1 ring-outline-variant/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Slack colorful company icon on a clean dark background representing productivity software" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCipHUU5L4YM6xAMORy0JtszdAI2tfE1SKJUjfStJ5tbw8iX3dXNV4GHWDWjQd-eoePIDj6KxQIFybDsz7aIfcRkKo6QWKpO2bMhtqaoU0dez0O7KzHDdjof7oncidKa9EHABdC3ex--uybt1F-yeszcZmen9SUOJ1CLtU_PHvAxOcxTsY___IZNWpii72QYiLpxDyHBgiW_e5-tV_mKzUT_yr_hXUf82Y3y05IRIAIY1liJ80d5GWfG8PQcL0xVgB7ohEV-xdXDOa1"/>
+</div>
+<div>
+<h3 class="font-semibold text-on-surface text-sm">Slack</h3>
+<p class="text-xs text-on-surface-variant">842 vaults</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Finance -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-1">
+<h2 class="font-headline text-xs font-extrabold uppercase tracking-[0.15em] text-tertiary">Finance</h2>
+<span class="h-[1px] flex-1 bg-surface-container-highest ml-4"></span>
+</div>
+<div class="space-y-3">
+<!-- App Item: Wallet -->
+<div class="flex items-center justify-between p-4 bg-surface-container rounded-xl ring-1 ring-outline-variant/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div>
+<h3 class="font-semibold text-on-surface text-sm">Chase Bank</h3>
+<p class="text-xs text-on-surface-variant">12 alerts</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+<!-- App Item: Crypto -->
+<div class="flex items-center justify-between p-4 bg-surface-container rounded-xl ring-1 ring-outline-variant/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Cryptocurrency icon logo with golden glow and digital circuit board patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmsipMq7WTJaQou_MzBksMiRJ7HphZnOXMWLaB-qyEdis4SXOuPT8PH3m0-Icx0Asf1tCqMcdSKaUwbqmSjPW9Xs-upvEl3sfNg2tjININD9vSPoCsD3WxroHHa0TK9De0SI9EiHpCRnaqWKjs_xUOve2HplLqb7exkSKVvTLxUiQ-6v0GtZYhudDTBc-dsLQxwLMoz1BAuHhSxD5KXDThaZ1VC8QGvtvGbboAC6J17mV_KIBhYDL7v363kK4sqYtmYvggqSyNAQ1j"/>
+</div>
+<div>
+<h3 class="font-semibold text-on-surface text-sm">Coinbase</h3>
+<p class="text-xs text-on-surface-variant">3,120 logs</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Bar -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-background via-background/95 to-transparent z-50">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container py-4 rounded-full font-headline font-bold text-on-primary shadow-[0_8px_24px_rgba(77,142,255,0.25)] press-scale-95 flex items-center justify-center gap-2">
+<span>Apply Changes</span>
+<span class="material-symbols-outlined text-sm">check_circle</span>
+</button>
+</div>
+</body></html>

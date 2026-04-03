@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notification Details - Vault</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#3c2f00",
+              "surface-variant": "#353534",
+              "surface-container-highest": "#353534",
+              "tertiary": "#ebc23e",
+              "surface-container": "#201f1f",
+              "surface-dim": "#131313",
+              "surface-container-low": "#1c1b1b",
+              "secondary": "#45d8ed",
+              "background": "#0A0A0A",
+              "on-primary-fixed-variant": "#004495",
+              "error-container": "#93000a",
+              "primary": "#adc6ff",
+              "inverse-surface": "#e5e2e1",
+              "outline": "#8c909f",
+              "surface-container-high": "#2a2a2a",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-container": "#00bacd",
+              "on-secondary-container": "#00444d",
+              "tertiary-fixed": "#ffe087",
+              "on-tertiary-fixed-variant": "#574500",
+              "primary-container": "#4d8eff",
+              "on-secondary-fixed-variant": "#004f58",
+              "on-surface-variant": "#c2c6d6",
+              "on-secondary": "#00363d",
+              "on-error": "#690005",
+              "tertiary-fixed-dim": "#ebc23e",
+              "primary-fixed-dim": "#adc6ff",
+              "primary-fixed": "#d8e2ff",
+              "outline-variant": "#424754",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#3a3939",
+              "surface": "#131313",
+              "on-error-container": "#ffdad6",
+              "on-background": "#e5e2e1",
+              "on-tertiary-container": "#4e3d00",
+              "on-surface": "#e5e2e1",
+              "inverse-primary": "#005ac2",
+              "secondary-fixed-dim": "#45d8ed",
+              "error": "#ffb4ab",
+              "on-tertiary-fixed": "#241a00",
+              "tertiary-container": "#cda721",
+              "on-primary-fixed": "#001a42",
+              "on-primary-container": "#00285d",
+              "secondary-fixed": "#98f0ff",
+              "on-primary": "#002e6a",
+              "on-secondary-fixed": "#001f24",
+              "surface-tint": "#adc6ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope", "sans-serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-app-bar {
+        background: rgba(10, 10, 10, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .pulse-indicator {
+        box-shadow: 0 0 12px #45d8ed;
+        animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: .6; transform: scale(1.1); }
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 glass-app-bar flex items-center justify-between px-4 py-4 h-16">
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<h1 class="font-headline text-[1.1rem] font-bold tracking-tight text-on-surface">Notification Details</h1>
+<div class="flex gap-1">
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-tertiary">push_pin</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-error-container/20 rounded-full transition-colors">
+<span class="material-symbols-outlined text-error">delete</span>
+</button>
+</div>
+</header>
+<main class="pt-20 pb-8 px-5 max-w-[390px] mx-auto min-h-screen">
+<!-- App Info Header -->
+<section class="flex flex-col items-center mt-6 mb-8">
+<div class="relative">
+<img alt="WhatsApp Icon" class="w-16 h-16 rounded-[1.25rem] bg-surface-container-high shadow-2xl" data-alt="Modern high-resolution app icon for a messaging service with rounded square corners and vibrant green primary color on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzKsC-jchv40R8YymWw7ubKwoCSOlZ9_PnZRtmaLygjsecZxKTzNJcwVYWr6q_IQQHWNSFSHB6ergAjVTiAPFZvtQIM-6PahVVpg9HBtOiqGMxlP9J6HRDZtk2kOpnt66igyDNyaJF8j_x4k4BCNXv9I21Is5m48L66jtkhAPWXJ85dlXNi_IuJVoBcw5buJE5EBmjPyGmRSX3_YjoQ48dTpwinXrRUHJ4z8NiGe18g_JjmqnpNwPwkGzL8yGOHvZcGNZgNvUl86Jn"/>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 bg-secondary rounded-full pulse-indicator"></div>
+</div>
+<h2 class="mt-4 font-headline text-2xl font-extrabold text-on-surface">WhatsApp</h2>
+<p class="font-label text-[11px] text-outline uppercase tracking-widest mt-1">com.whatsapp</p>
+</section>
+<!-- Main Notification Card -->
+<article class="bg-surface-container p-6 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.4)] mb-4">
+<div class="flex justify-between items-start mb-4">
+<div class="flex flex-col">
+<span class="font-headline text-xl font-bold text-on-surface leading-tight">Rahul Sharma</span>
+<span class="inline-flex mt-2 px-3 py-1 bg-primary/10 text-primary-container text-[11px] font-bold rounded-full uppercase tracking-tighter">Messaging</span>
+</div>
+<time class="font-label text-[10px] text-outline-variant font-medium text-right">MAR 20, 2026<br/>2:45 PM</time>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-[15px]">
+                Hey, did you complete the project? Send me the files when you're done. I need them before tomorrow morning for the presentation.
+            </p>
+</article>
+<!-- OTP Extracted Card (Contextual Highlight) -->
+<section class="bg-secondary-container/10 border-l-4 border-secondary p-5 rounded-xl mb-6 flex items-center justify-between">
+<div>
+<p class="font-label text-[10px] text-secondary uppercase font-bold tracking-widest mb-1">Vault Intelligence</p>
+<h3 class="text-secondary font-headline font-bold text-lg">OTP Detected: 748291</h3>
+</div>
+<button class="bg-secondary/20 hover:bg-secondary/30 text-secondary px-4 py-2 rounded-lg font-bold text-xs transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+                COPY
+            </button>
+</section>
+<!-- Vertical Action Buttons Row -->
+<nav class="grid grid-cols-3 gap-4 mb-10">
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-high rounded-2xl group transition-all">
+<span class="material-symbols-outlined text-outline group-hover:text-primary mb-2 transition-colors">content_copy</span>
+<span class="text-[11px] font-bold text-outline group-hover:text-on-surface uppercase">Copy</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-high rounded-2xl group transition-all">
+<span class="material-symbols-outlined text-outline group-hover:text-primary mb-2 transition-colors">share</span>
+<span class="text-[11px] font-bold text-outline group-hover:text-on-surface uppercase">Share</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-high rounded-2xl group transition-all">
+<span class="material-symbols-outlined text-outline group-hover:text-tertiary mb-2 transition-colors">push_pin</span>
+<span class="text-[11px] font-bold text-outline group-hover:text-on-surface uppercase">Pin</span>
+</button>
+</nav>
+<!-- Related Notifications -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-headline text-sm font-bold text-outline uppercase tracking-widest">Related Thread</h4>
+<button class="text-primary text-xs font-bold">View All</button>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-4 no-scrollbar">
+<!-- Related Card 1 -->
+<div class="flex-shrink-0 w-64 bg-surface-container-low p-4 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] font-bold text-outline uppercase">Earlier today</span>
+</div>
+<p class="text-[13px] text-on-surface-variant line-clamp-2">"Can we hop on a quick call at 5?"</p>
+</div>
+<!-- Related Card 2 -->
+<div class="flex-shrink-0 w-64 bg-surface-container-low p-4 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-[16px] text-outline">history</span>
+<span class="text-[10px] font-bold text-outline uppercase">Yesterday</span>
+</div>
+<p class="text-[13px] text-on-surface-variant line-clamp-2">"Sent you the meeting invite for the stakeholder sync."</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Shell Placeholder (Not visible on this detail sub-page as per UX rules) -->
+<!-- But keeping bottom spacing for device gesture bar -->
+<div class="h-8 bg-transparent"></div>
+</body></html>
